@@ -31,7 +31,7 @@ Vanilla JS, HTML, CSS — no frameworks, no backend.
 
 ## License
 
-MIT — see [LICENSE](./LICENSE)
+MIT
 
 ---
 
